@@ -1,0 +1,6 @@
+{
+  "name": "Smartstud",
+  "description": "Smart study app with daily, weekly, and monthly targets, notes, previous year questions (PYQs), study roadmaps, study material, and AI study helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
